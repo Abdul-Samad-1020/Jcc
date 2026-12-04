@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JCC Sports Arena | Mirpur, Azad Kashmir</title>
+   <link rel="icon" type="image/png" href="/assets/images/Code_Generated_Image.png">
+
+  <meta name="description" content="Premier sports arena and gaming center in Mirpur, Azad Kashmir. Cricket practice nets, BWF Badminton courts, and Indoor Ludo tournaments. Developed by Abdul Samad.">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+
+  <!-- Google Fonts & Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="flex flex-col min-h-screen bg-slate-50 text-slate-800 antialiased selection:bg-brand-sky selection:text-brand-navy">
+
+  <!-- ==================== TOP FREE-TIER DEVELOPER ADVERTISEMENT BANNER ==================== -->
+  <div class="ad-banner-gradient text-white text-xs py-2 px-4 border-b border-brand-sky/20">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="bg-brand-gold text-slate-900 font-extrabold uppercase px-2 py-0.5 rounded text-[10px] tracking-wider shadow">PRO BONO DEVELOPER EDITION</span>
+        <p class="font-medium">Designed & Built by <span class="font-bold text-brand-sky">Abdul Samad</span> • Full-Stack Web Solutions</p>
+      </div>
+      <div class="flex items-center gap-4 text-slate-200">
+        <a href="https://github.com/Abdul-Samad-1020" target="_blank" class="hover:text-brand-sky transition flex items-center gap-1">
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/abdulsamadmughal" target="_blank" class="hover:text-brand-sky transition flex items-center gap-1">
+          <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+        <a href="mailto:abdulsamadmughal@icloud.com" class="hover:text-brand-sky transition flex items-center gap-1 hidden md:flex">
+          <i class="fa-solid fa-envelope"></i> Hire Developer
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOP NAVIGATION ==================== -->
+  <header class="sticky top-0 z-50 glass-nav text-white border-b border-slate-700/50 shadow-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo -->
+        <a href="#home" onclick="switchPage('home')" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-12 h-12 flex items-center justify-center rounded-xl bg-gradient-to-br from-brand-royal to-brand-sky p-0.5 shadow-lg group-hover:scale-105 transition-transform">
+            <svg class="w-full h-full rounded-[10px] bg-brand-navy p-1.5" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="50" cy="50" r="42" stroke="url(#logo-grad)" stroke-width="6" fill="none"/>
+              <!-- Cricket Wickets & Badminton Racket Silhouette -->
+              <path d="M35 30 L35 70 M45 30 L45 70 M55 30 L55 70 M30 30 L60 30" stroke="#38BDF8" stroke-width="4" stroke-linecap="round"/>
+              <ellipse cx="68" cy="40" rx="12" ry="16" stroke="#2563EB" stroke-width="4" fill="none"/>
+              <path d="M68 56 L75 75" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+              <!-- Ludo Dice Accent -->
+              <rect x="25" y="60" width="14" height="14" rx="3" fill="#F59E0B"/>
+              <circle cx="32" cy="67" r="2" fill="#102A43"/>
+              <defs>
+                <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#38BDF8"/>
+                  <stop offset="100%" stop-color="#2563EB"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="text-xl font-extrabold tracking-wider bg-gradient-to-r from-white via-slate-100 to-brand-sky bg-clip-text text-transparent">JCC SPORTS</span>
+            <span class="text-[10px] uppercase font-bold tracking-widest text-brand-sky -mt-1">ARENA • MIRPUR AJK</span>
+          </div>
+        </a>
+
+        <!-- Desktop Links -->
+        <nav class="hidden md:flex items-center space-x-1 lg:space-x-2 text-sm font-medium">
+          <button onclick="switchPage('home')" id="nav-home" class="nav-btn px-3 py-2 rounded-lg transition-colors hover:text-brand-sky hover:bg-slate-800/50">Home</button>
+          <button onclick="switchPage('about')" id="nav-about" class="nav-btn px-3 py-2 rounded-lg transition-colors hover:text-brand-sky hover:bg-slate-800/50">About</button>
+          <button onclick="switchPage('sports')" id="nav-sports" class="nav-btn px-3 py-2 rounded-lg transition-colors hover:text-brand-sky hover:bg-slate-800/50">Sports & Facilities</button>
+          <button onclick="switchPage('players')" id="nav-players" class="nav-btn px-3 py-2 rounded-lg transition-colors hover:text-brand-sky hover:bg-slate-800/50">Players</button>
+          <button onclick="switchPage('gallery')" id="nav-gallery" class="nav-btn px-3 py-2 rounded-lg transition-colors hover:text-brand-sky hover:bg-slate-800/50">Gallery</button>
+          <button onclick="switchPage('contact')" id="nav-contact" class="nav-btn px-3 py-2 rounded-lg transition-colors hover:text-brand-sky hover:bg-slate-800/50">Contact</button>
+          
+         
+        </nav>
+
+        <!-- CTA & Mobile Toggle -->
+        <div class="flex items-center space-x-3">
+          <button onclick="switchPage('sports')" class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-xl text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r from-brand-royal to-blue-600 hover:from-blue-600 hover:to-brand-royal shadow-lg shadow-blue-500/30 hover:shadow-blue-500/50 transition-all transform hover:-translate-y-0.5">
+            Explore Facilities
+          </button>
+
+          <!-- Mobile Hamburger -->
+          <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 focus:outline-none" aria-label="Toggle Navigation">
+            <i class="fa-solid fa-bars text-2xl" id="menu-icon"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden bg-brand-navy/98 border-b border-slate-800 px-4 pt-2 pb-6 space-y-2 text-base font-medium">
+      <button onclick="switchPage('home'); toggleMobileMenu();" class="block w-full text-left px-3 py-2.5 rounded-lg text-slate-200 hover:bg-brand-royal hover:text-white transition">Home</button>
+      <button onclick="switchPage('about'); toggleMobileMenu();" class="block w-full text-left px-3 py-2.5 rounded-lg text-slate-200 hover:bg-brand-royal hover:text-white transition">About JCC</button>
+      <button onclick="switchPage('sports'); toggleMobileMenu();" class="block w-full text-left px-3 py-2.5 rounded-lg text-slate-200 hover:bg-brand-royal hover:text-white transition">Sports & Facilities</button>
+      <button onclick="switchPage('players'); toggleMobileMenu();" class="block w-full text-left px-3 py-2.5 rounded-lg text-slate-200 hover:bg-brand-royal hover:text-white transition">Players & Community</button>
+      <button onclick="switchPage('gallery'); toggleMobileMenu();" class="block w-full text-left px-3 py-2.5 rounded-lg text-slate-200 hover:bg-brand-royal hover:text-white transition">Media Gallery</button>
+      <button onclick="switchPage('contact'); toggleMobileMenu();" class="block w-full text-left px-3 py-2.5 rounded-lg text-slate-200 hover:bg-brand-royal hover:text-white transition">Contact Us</button>
+      <button onclick="switchPage('code'); toggleMobileMenu();" class="block w-full text-left px-3 py-2.5 rounded-lg bg-slate-800 text-brand-sky hover:bg-brand-sky hover:text-brand-navy font-semibold transition">
+        <i class="fa-solid fa-code mr-2"></i> Inspect Source Architecture
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT CONTAINER (SPA VIEW SWITCHER) ==================== -->
+  <main class="flex-grow">
+
+    <!-- PAGE 1: HOME PAGE -->
+    <div id="page-home" class="page-content">
+      <!-- Hero Section -->
+      <section class="relative bg-brand-navy text-white overflow-hidden min-h-[85vh] flex items-center">
+        <!-- Background Image & Overlay -->
+        <div class="absolute inset-0 z-0">
+          <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1920&q=80" alt="Sports Stadium" class="w-full h-full object-cover object-center opacity-30 transform scale-105">
+          <div class="absolute inset-0 bg-gradient-to-r from-brand-navy via-brand-navy/90 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32">
+          <div class="max-w-3xl space-y-8">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-royal/30 border border-brand-sky/40 text-brand-sky text-xs font-semibold uppercase tracking-widest backdrop-blur-md">
+              <span class="w-2 h-2 rounded-full bg-brand-sky animate-ping"></span>
+              Mirpur, Azad Kashmir Premier Arena
+            </div>
+            <h1 class="text-4xl sm:text-6xl font-black tracking-tight leading-tight text-white">
+              Where <span class="bg-gradient-to-r from-brand-sky via-blue-400 to-brand-royal bg-clip-text text-transparent">Passion</span> Meets Performance.
+            </h1>
+            <p class="text-lg sm:text-xl text-slate-300 font-normal leading-relaxed max-w-2xl">
+              Welcome to JCC Sports Arena. Mirpur's home for <strong class="text-white font-semibold">Cricket practice</strong>, professional <strong class="text-white font-semibold">Indoor Badminton courts</strong>, and strategic <strong class="text-white font-semibold">Ludo gaming arenas</strong>.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-4">
+              <button onclick="switchPage('sports')" class="px-8 py-4 rounded-xl bg-brand-royal hover:bg-blue-600 text-white font-bold text-base shadow-lg shadow-blue-500/30 hover:shadow-blue-500/50 hover:-translate-y-0.5 transition-all flex items-center gap-2">
+                Explore Sports <i class="fa-solid fa-arrow-right text-sm"></i>
+              </button>
+              <button onclick="switchPage('about')" class="px-8 py-4 rounded-xl bg-slate-800/80 hover:bg-slate-800 text-slate-200 border border-slate-700 hover:border-slate-500 font-semibold text-base backdrop-blur-md transition-all">
+                Discover JCC Story
+              </button>
+            </div>
+
+            <!-- Quick Metrics -->
+            <div class="grid grid-cols-3 gap-4 pt-8 border-t border-slate-800/80">
+              <div>
+                <p class="text-2xl sm:text-3xl font-extrabold text-brand-sky">3</p>
+                <p class="text-xs text-slate-400 uppercase tracking-wider font-medium">Core Sports Disciplines</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-extrabold text-white">100%</p>
+                <p class="text-xs text-slate-400 uppercase tracking-wider font-medium">Verified Facilities</p>
+              </div>
+              <div>
+                <p class="text-2xl sm:text-3xl font-extrabold text-brand-gold">AJK</p>
+                <p class="text-xs text-slate-400 uppercase tracking-wider font-medium">Mirpur Community</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sports & Facilities Cards (Cricket, Badminton, Ludo) -->
+      <section class="py-20 bg-brand-bgLight">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+            <h2 class="text-xs font-bold text-brand-royal uppercase tracking-widest">Our Arena Disciplines</h2>
+            <p class="text-3xl sm:text-4xl font-extrabold text-brand-darkText">Explore Featured Sports & Gaming</p>
+            <p class="text-slate-600">State-of-the-art turf nets, BWF synthetic badminton surfaces, and comfortable board game lounges.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Cricket -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all card-hover border border-slate-100 flex flex-col">
+              <div class="relative h-60 overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=800&q=80" alt="Cricket Nets & Pitch" class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500">
+                <span class="absolute top-4 left-4 bg-brand-navy/90 text-brand-sky text-xs font-bold px-3 py-1 rounded-full backdrop-blur-md">Pitches & Nets</span>
+              </div>
+              <div class="p-6 flex flex-col flex-grow">
+                <div class="flex items-center gap-2 mb-2 text-brand-royal">
+                  <i class="fa-solid fa-baseball text-lg"></i>
+                  <h3 class="text-xl font-bold text-brand-darkText">Cricket Nets & Pitch</h3>
+                </div>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">
+                  All-weather pitch netting for fast bowling practice, tape-ball matches, and hard-ball batting refinement with floodlights.
+                </p>
+                <button onclick="switchPage('sports')" class="text-brand-royal font-bold text-sm hover:text-brand-navy inline-flex items-center gap-2">
+                  View Specifications <i class="fa-solid fa-chevron-right text-xs"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Badminton -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all card-hover border border-slate-100 flex flex-col">
+              <div class="relative h-60 overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?auto=format&fit=crop&w=800&q=80" alt="Indoor Badminton Court" class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500">
+                <span class="absolute top-4 left-4 bg-brand-navy/90 text-brand-sky text-xs font-bold px-3 py-1 rounded-full backdrop-blur-md">BWF Synthetic</span>
+              </div>
+              <div class="p-6 flex flex-col flex-grow">
+                <div class="flex items-center gap-2 mb-2 text-brand-royal">
+                  <i class="fa-solid fa-feather text-lg"></i>
+                  <h3 class="text-xl font-bold text-brand-darkText">Badminton Courts</h3>
+                </div>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">
+                  Standard indoor synthetic courts with non-glare LED illumination, high-grip flooring, and singles/doubles layouts.
+                </p>
+                <button onclick="switchPage('sports')" class="text-brand-royal font-bold text-sm hover:text-brand-navy inline-flex items-center gap-2">
+                  View Specifications <i class="fa-solid fa-chevron-right text-xs"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Ludo -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all card-hover border border-slate-100 flex flex-col">
+              <div class="relative h-60 overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?auto=format&fit=crop&w=800&q=80" alt="Ludo & Board Gaming Lounge" class="w-full h-full object-cover transform hover:scale-110 transition-transform duration-500">
+                <span class="absolute top-4 left-4 bg-brand-navy/90 text-brand-gold text-xs font-bold px-3 py-1 rounded-full backdrop-blur-md">Strategy Lounge</span>
+              </div>
+              <div class="p-6 flex flex-col flex-grow">
+                <div class="flex items-center gap-2 mb-2 text-brand-gold">
+                  <i class="fa-solid fa-dice text-lg"></i>
+                  <h3 class="text-xl font-bold text-brand-darkText">Ludo Arena & Club</h3>
+                </div>
+                <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">
+                  Dedicated board game tables for casual 4-player matches, strategic showdowns, and organized community tournaments.
+                </p>
+                <button onclick="switchPage('sports')" class="text-brand-royal font-bold text-sm hover:text-brand-navy inline-flex items-center gap-2">
+                  View Specifications <i class="fa-solid fa-chevron-right text-xs"></i>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Developer Spotlight / Ad Card -->
+      <section class="py-12 bg-white border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="bg-gradient-to-br from-brand-navy via-slate-900 to-brand-navy rounded-3xl p-8 sm:p-12 text-white shadow-2xl relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-brand-sky/10 rounded-full blur-3xl pointer-events-none"></div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center relative z-10">
+              <div class="flex flex-col items-center text-center md:items-start md:text-left">
+                <div class="relative mb-4">
+                  <img src="https://avatars.githubusercontent.com/u/168763709?v=4" alt="Abdul Samad Developer" class="w-28 h-28 rounded-2xl object-cover border-4 border-brand-sky shadow-xl">
+                  <span class="absolute -bottom-2 -right-2 bg-brand-gold text-slate-900 text-[10px] font-black px-2 py-0.5 rounded-full uppercase">Lead Dev</span>
+                </div>
+                <h4 class="text-xl font-bold text-white">Abdul Samad</h4>
+                <p class="text-brand-sky text-xs font-semibold">Frontend & Web Application Architect</p>
+              </div>
+
+              <div class="space-y-3 md:col-span-2">
+                <span class="text-brand-gold text-xs font-bold uppercase tracking-widest">Free Website Project Attribution</span>
+                <h3 class="text-2xl sm:text-3xl font-extrabold">Crafted with Precision for JCC Sports Arena</h3>
+                <p class="text-slate-300 text-sm leading-relaxed">
+                  This responsive web platform was created as a lightweight, framework-free solution using modern HTML5, Tailwind CSS, and Vanilla JS. Need a custom site or web app for your business?
+                </p>
+                
+                <div class="flex flex-wrap gap-3 pt-2">
+                  <a href="https://github.com/Abdul-Samad-1020" target="_blank" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold transition flex items-center gap-2 border border-slate-700">
+                    <i class="fa-brands fa-github text-sm"></i> GitHub Profile
+                  </a>
+                  <a href="https://www.linkedin.com/in/abdulsamadmughal" target="_blank" class="px-4 py-2.5 rounded-xl bg-brand-royal hover:bg-blue-600 text-white text-xs font-bold transition flex items-center gap-2">
+                    <i class="fa-brands fa-linkedin text-sm"></i> LinkedIn Connection
+                  </a>
+                  <a href="mailto:abdulsamadmughal@icloud.com" class="px-4 py-2.5 rounded-xl bg-brand-sky hover:bg-sky-400 text-brand-navy text-xs font-bold transition flex items-center gap-2">
+                    <i class="fa-solid fa-envelope text-sm"></i> Contact Abdul Samad
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose JCC -->
+      <section class="py-20 bg-brand-bgLight">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+            <h2 class="text-xs font-bold text-brand-royal uppercase tracking-widest">Why Choose JCC Arena</h2>
+            <p class="text-3xl sm:text-4xl font-extrabold text-brand-darkText">Built for Athletes & Enthusiasts</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+              <div class="w-14 h-14 rounded-xl bg-blue-50 text-brand-royal flex items-center justify-center text-2xl mb-6">
+                <i class="fa-solid fa-trophy"></i>
+              </div>
+              <h3 class="text-xl font-bold text-brand-darkText mb-3">Cricket & Badminton Standards</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">Dedicated practice nets and court surfaces optimized for precision play and player safety.</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+              <div class="w-14 h-14 rounded-xl bg-blue-50 text-brand-gold flex items-center justify-center text-2xl mb-6">
+                <i class="fa-solid fa-dice-five"></i>
+              </div>
+              <h3 class="text-xl font-bold text-brand-darkText mb-3">Community Ludo Culture</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">Fostering friendly indoor games and strategic tournaments for mind sports fans of all ages.</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+              <div class="w-14 h-14 rounded-xl bg-blue-50 text-brand-royal flex items-center justify-center text-2xl mb-6">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <h3 class="text-xl font-bold text-brand-darkText mb-3">Prime Mirpur Location</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">Situated in Mirpur, Azad Kashmir with accessible parking and floodlit extended operating hours.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Location Section -->
+      <section class="py-20 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+            <div class="lg:col-span-1 bg-brand-navy text-white p-8 rounded-2xl flex flex-col justify-between">
+              <div>
+                <span class="text-brand-sky text-xs font-bold uppercase tracking-widest">Find Us</span>
+                <h3 class="text-2xl font-bold mt-2 mb-4">Location & Access</h3>
+                <p class="text-slate-300 text-sm leading-relaxed mb-6">
+                  Conveniently located in Mirpur, Azad Kashmir, Pakistan. Visit us for cricket net practice, badminton sessions, or ludo matches.
+                </p>
+                <div class="space-y-4 text-sm text-slate-300">
+                  <div class="flex items-start gap-3">
+                    <i class="fa-solid fa-location-dot text-brand-sky mt-1"></i>
+                    <span>JCC Sports Arena, Main Sector Road, Mirpur, Azad Kashmir, Pakistan</span>
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-clock text-brand-sky"></i>
+                    <span>Open Daily: 07:00 AM - 11:00 PM</span>
+                  </div>
+                </div>
+              </div>
+              <button onclick="switchPage('contact')" class="mt-8 w-full py-3 rounded-xl bg-brand-royal hover:bg-blue-600 text-white font-bold text-sm transition">
+                Get Directions & Contact Form
+              </button>
+            </div>
+
+            <div class="lg:col-span-2 rounded-2xl overflow-hidden shadow-md border border-slate-200 min-h-[320px]">
+             <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d2544.818054590879!2d73.78649877567779!3d33.13827157351464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzPCsDA4JzE3LjgiTiA3M8KwNDcnMjAuNyJF!5e1!3m2!1sen!2s!4v1796405592317!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PAGE 2: ABOUT PAGE -->
+    <div id="page-about" class="page-content hidden">
+      <section class="bg-brand-navy text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-brand-sky text-xs font-bold uppercase tracking-widest">Our Story & Mission</span>
+          <h1 class="text-4xl sm:text-5xl font-black mt-2">About JCC Sports Arena</h1>
+          <p class="text-slate-300 max-w-2xl mt-4 text-base">Promoting Cricket practice, Badminton, and Ludo gaming in Mirpur, Azad Kashmir.</p>
+        </div>
+      </section>
+
+      <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+              <h2 class="text-3xl font-extrabold text-brand-darkText">Connecting Athletics & Community Board Gaming</h2>
+              <p class="text-slate-600 leading-relaxed">
+                JCC Sports Arena was created in Mirpur, AJK to bring together two essential pillars: high-intensity athletic facilities (<strong class="text-brand-darkText">Cricket</strong> and <strong class="text-brand-darkText">Badminton</strong>) and engaging indoor board game spaces (<strong class="text-brand-darkText">Ludo</strong>).
+              </p>
+              <p class="text-slate-600 leading-relaxed">
+                Whether you are sharpening your fast bowling in net sessions, playing a fast-paced badminton doubles match, or engaging in a competitive Ludo tournament with friends, JCC offers clean, modern amenities for all.
+              </p>
+            </div>
+            <div>
+              <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=800&q=80" alt="Sports Center" class="rounded-2xl shadow-xl w-full object-cover">
+            </div>
+          </div>
+
+          <!-- Mission, Vision & Developer Banner -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="p-8 rounded-2xl bg-brand-bgLight border border-slate-200 space-y-4">
+              <div class="w-12 h-12 rounded-xl bg-brand-royal text-white flex items-center justify-center text-xl">
+                <i class="fa-solid fa-bullseye"></i>
+              </div>
+              <h3 class="text-xl font-bold text-brand-darkText">Our Mission</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">To provide accessible, well-maintained sports facilities for Cricket net practice, Badminton courts, and mind games like Ludo across Mirpur.</p>
+            </div>
+
+            <div class="p-8 rounded-2xl bg-brand-bgLight border border-slate-200 space-y-4">
+              <div class="w-12 h-12 rounded-xl bg-brand-sky text-brand-navy flex items-center justify-center text-xl font-bold">
+                <i class="fa-solid fa-eye"></i>
+              </div>
+              <h3 class="text-xl font-bold text-brand-darkText">Our Vision</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">To build a vibrant community hub where players of all skill levels meet, compete, and stay active.</p>
+            </div>
+
+            <!-- Developer Card -->
+            <div class="p-8 rounded-2xl bg-slate-900 text-white border border-slate-700 space-y-4">
+              <div class="w-12 h-12 rounded-xl bg-brand-gold text-slate-900 flex items-center justify-center text-xl font-bold">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <h3 class="text-xl font-bold text-white">Developer Credit</h3>
+              <p class="text-slate-300 text-xs leading-relaxed">Website engineered by <strong class="text-brand-sky">Abdul Samad</strong>. Clean single-page vanilla JS architecture.</p>
+              <a href="https://github.com/Abdul-Samad-1020" target="_blank" class="text-xs text-brand-sky underline font-semibold block">GitHub Profile →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PAGE 3: SPORTS & FACILITIES PAGE (CRICKET, BADMINTON, LUDO) -->
+    <div id="page-sports" class="page-content hidden">
+      <section class="bg-brand-navy text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-brand-sky text-xs font-bold uppercase tracking-widest">Arena Specifications</span>
+          <h1 class="text-4xl sm:text-5xl font-black mt-2">Cricket, Badminton & Ludo Facilities</h1>
+          <p class="text-slate-300 max-w-2xl mt-4 text-base">In-depth details for our three specialized sports disciplines.</p>
+        </div>
+      </section>
+
+      <section class="py-16 bg-brand-bgLight">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+
+          <!-- 1. Cricket -->
+          <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+            <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=800&q=80" alt="Cricket Pitch Nets" class="rounded-2xl h-80 w-full object-cover shadow-md">
+            <div class="space-y-4">
+              <span class="text-xs font-bold text-brand-royal uppercase tracking-wider">Practice Nets & Pitch</span>
+              <h2 class="text-3xl font-extrabold text-brand-darkText">Cricket Practice Nets</h2>
+              <p class="text-slate-600 text-sm leading-relaxed">
+                Equipped with durable pitch turf and full safety netting for tape-ball and hard-ball practice sessions. Suitable for individual bowling practice or team net sessions.
+              </p>
+              <ul class="space-y-2 text-sm text-slate-700">
+                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brand-royal"></i> Standard 22-yard turf nets</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brand-royal"></i> Night floodlight setup</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brand-royal"></i> Protective surrounding nets</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 2. Badminton -->
+          <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+            <div class="space-y-4 order-2 lg:order-1">
+              <span class="text-xs font-bold text-brand-royal uppercase tracking-wider">Indoor Court</span>
+              <h2 class="text-3xl font-extrabold text-brand-darkText">BWF Badminton Court</h2>
+              <p class="text-slate-600 text-sm leading-relaxed">
+                Features anti-slip synthetic floor matting for foot protection, precise boundary markings, and non-glare overhead lighting.
+              </p>
+              <ul class="space-y-2 text-sm text-slate-700">
+                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brand-royal"></i> Standard BWF court markings</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brand-royal"></i> Non-slip synthetic matting</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brand-royal"></i> Indoor ventilation & seating</li>
+              </ul>
+            </div>
+            <img src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?auto=format&fit=crop&w=800&q=80" alt="Badminton Court" class="rounded-2xl h-80 w-full object-cover shadow-md order-1 lg:order-2">
+          </div>
+
+          <!-- 3. Ludo -->
+          <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+            <img src="https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?auto=format&fit=crop&w=800&q=80" alt="Ludo Lounge" class="rounded-2xl h-80 w-full object-cover shadow-md">
+            <div class="space-y-4">
+              <span class="text-xs font-bold text-brand-gold uppercase tracking-wider">Mind Games Lounge</span>
+              <h2 class="text-3xl font-extrabold text-brand-darkText">Ludo Gaming Arena</h2>
+              <p class="text-slate-600 text-sm leading-relaxed">
+                Dedicated indoor tables designed for casual and competitive 4-player Ludo matches. Comfortable seating and organized community bracket games.
+              </p>
+              <ul class="space-y-2 text-sm text-slate-700">
+                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brand-gold"></i> Premium custom board setups</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brand-gold"></i> Air-conditioned lounge area</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-brand-gold"></i> Tournament leaderboards</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </div>
+
+    <!-- PAGE 4: PLAYERS & COMMUNITY PAGE -->
+    <div id="page-players" class="page-content hidden">
+      <section class="bg-brand-navy text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-brand-sky text-xs font-bold uppercase tracking-widest">Community Roster</span>
+          <h1 class="text-4xl sm:text-5xl font-black mt-2">Players & Community</h1>
+          <p class="text-slate-300 max-w-2xl mt-4 text-base">Community members playing Cricket, Badminton, and Ludo at JCC Arena.</p>
+        </div>
+      </section>
+
+      <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+          
+          <div class="bg-blue-50 border-l-4 border-brand-royal p-4 rounded-r-xl">
+            <p class="text-xs sm:text-sm text-slate-700">
+              <span class="font-bold">Community Player Roster Notice:</span> The player cards below feature representative community profile placeholders for local sports members in Mirpur.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            <!-- Player Card 1 -->
+            <div class="bg-brand-bgLight rounded-2xl overflow-hidden border border-slate-200 text-center p-6 shadow-sm hover:shadow-md transition">
+              <img src="https://scontent.fxjm3-1.fna.fbcdn.net/v/t39.30808-6/468590967_122125621070516482_2750383670832476047_n.jpg?stp=c38.0.1814.1814a_dst-jpg_tt6&cstp=mx1814x1814&ctp=s565x565&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=D5K1qHl4raoQ7kNvwH8KjUO&_nc_oc=Adrq2LR_-V3UzofVALG4ZlYAcxFaHM0JbyyiDO29_587zUwG221AkM7nwWGVHPZNgvQ&_nc_zt=23&_nc_ht=scontent.fxjm3-1.fna&_nc_gid=a-vimwZAKcFwZ9NGY-ntIA&_nc_ss=7b3a8&oh=00_AQVZjJLOPVpgr0M2jm1R5fYKD-CdlP-j22qg-L88gAjvOQ&oe=6B18F037" alt="Cricket Player" class="w-28 h-28 rounded-full mx-auto object-cover border-4 border-white shadow-md mb-4">
+              <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold inline-block mb-2">Cricket</span>
+              <h3 class="text-lg font-bold text-brand-darkText">Muneeb Lalaa</h3>
+              <p class="text-xs text-slate-500 font-medium">open player • kotli star</p>
+              <div class="mt-4 pt-4 border-t border-slate-200/80 text-xs text-slate-500">
+                Mirpur Community Member
+              </div>
+            </div>
+
+            <!-- Player Card 2 -->
+            <div class="bg-brand-bgLight rounded-2xl overflow-hidden border border-slate-200 text-center p-6 shadow-sm hover:shadow-md transition">
+              <img src="/assets/images/pomi.jpeg" alt="Badminton Player" class="w-28 h-28 rounded-full mx-auto object-cover border-4 border-white shadow-md mb-4">
+              <span class="px-3 py-1 rounded-full bg-brand-sky/20 text-brand-navy text-xs font-bold inline-block mb-2">Badminton</span>
+              <h3 class="text-lg font-bold text-brand-darkText">Saif</h3>
+              <p class="text-xs text-slate-500 font-medium">All Chungi champion • Pomi Club Player</p>
+              <div class="mt-4 pt-4 border-t border-slate-200/80 text-xs text-slate-500">
+                Mirpur Community Member
+              </div>
+            </div>
+
+            <!-- Player Card 3 -->
+            <div class="bg-brand-bgLight rounded-2xl overflow-hidden border border-slate-200 text-center p-6 shadow-sm hover:shadow-md transition">
+              <img src="\assets\images/hizam.jpeg" alt="Ludo Champion" class="w-28 h-28 rounded-full mx-auto object-cover border-4 border-white shadow-md mb-4">
+              <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold inline-block mb-2">Referee</span>
+              <h3 class="text-lg font-bold text-brand-darkText">khazam start</h3>
+              <p class="text-xs text-slate-500 font-medium">Certified international badminton referee</p>
+              <div class="mt-4 pt-4 border-t border-slate-200/80 text-xs text-slate-500">
+                Open Community Member
+              </div>
+            </div>
+
+            <!-- Player Card 4 -->
+            <div class="bg-brand-bgLight rounded-2xl overflow-hidden border border-slate-200 text-center p-6 shadow-sm hover:shadow-md transition">
+              <img src="https://scontent.fxjm3-1.fna.fbcdn.net/v/t39.30808-6/489918184_1048133853795145_8048664709202508289_n.jpg?stp=dst-jpg_tt6&cstp=mx1816x1814&ctp=s1816x1814&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=2MrQ6L1jjOgQ7kNvwGZaawk&_nc_oc=AdpFw-n_rLSuk8R3Qd35S2kmSg3RR9dlC_lFAEZNoiBGHM5pWyCYa-3pdNDPVUCqcYQ&_nc_zt=23&_nc_ht=scontent.fxjm3-1.fna&_nc_gid=pM3uofRNxQUDDoB6RkLB1w&_nc_ss=7b3a8&oh=00_AQURHTYB6YKGUXWHRnTeKkkIU9fIlpu9PcldPNPAN7kQSQ&oe=6B18BCCC" alt="Badminton Player" class="w-28 h-28 rounded-full mx-auto object-cover border-4 border-white shadow-md mb-4">
+              <span class="px-3 py-1 rounded-full bg-brand-sky/20 text-brand-navy text-xs font-bold inline-block mb-2">Badminton</span>
+              <h3 class="text-lg font-bold text-brand-darkText">Ahmed Altaf</h3>
+              <p class="text-xs text-slate-500 font-medium">Doubles Specialist</p>
+              <div class="mt-4 pt-4 border-t border-slate-200/80 text-xs text-slate-500">
+                Mirpur Community Member
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PAGE 5: GALLERY PAGE (FILTER + LIGHTBOX) -->
+    <div id="page-gallery" class="page-content hidden">
+      <section class="bg-brand-navy text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-brand-sky text-xs font-bold uppercase tracking-widest">Visual Portfolio</span>
+          <h1 class="text-4xl sm:text-5xl font-black mt-2">Sports Gallery</h1>
+          <p class="text-slate-300 max-w-2xl mt-4 text-base">Filter photographs for Cricket, Badminton, Ludo, and Community activities.</p>
+        </div>
+      </section>
+
+      <section class="py-12 bg-brand-bgLight min-h-[600px]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <!-- Category Filter Buttons -->
+          <div class="flex flex-wrap justify-center gap-2 mb-10">
+            <button onclick="filterGallery('all')" class="gallery-filter-btn px-5 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-brand-navy text-white shadow-md" data-filter="all">All Photos</button>
+            <button onclick="filterGallery('cricket')" class="gallery-filter-btn px-5 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-white text-slate-700 hover:bg-slate-200" data-filter="cricket">Cricket</button>
+            <button onclick="filterGallery('badminton')" class="gallery-filter-btn px-5 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-white text-slate-700 hover:bg-slate-200" data-filter="badminton">Badminton</button>
+            <button onclick="filterGallery('ludo')" class="gallery-filter-btn px-5 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-white text-slate-700 hover:bg-slate-200" data-filter="ludo">Ludo</button>
+            <button onclick="filterGallery('community')" class="gallery-filter-btn px-5 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-white text-slate-700 hover:bg-slate-200" data-filter="community">Community</button>
+          </div>
+
+          <!-- Gallery Items Grid -->
+          <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Dynamic Items Rendered via JavaScript -->
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PAGE 6: CONTACT PAGE -->
+    <div id="page-contact" class="page-content hidden">
+      <section class="bg-brand-navy text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-brand-sky text-xs font-bold uppercase tracking-widest">Reach Out</span>
+          <h1 class="text-4xl sm:text-5xl font-black mt-2">Contact & Location</h1>
+          <p class="text-slate-300 max-w-2xl mt-4 text-base">Get in touch with JCC Sports Arena in Mirpur, AJK.</p>
+        </div>
+      </section>
+
+      <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            
+            <!-- Details & Map -->
+            <div class="space-y-8">
+              <div>
+                <h2 class="text-2xl font-bold text-brand-darkText mb-4">Location Details</h2>
+                <div class="space-y-4 text-sm">
+                  <div class="flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-lg bg-blue-50 text-brand-royal flex items-center justify-center text-lg shrink-0">
+                      <i class="fa-solid fa-map-pin"></i>
+                    </div>
+                    <div>
+                      <h4 class="font-bold text-brand-darkText">Arena Address</h4>
+                      <p class="text-slate-600">JCC Sports Arena,  Sector F3 , Mirpur, Azad Kashmir, Pakistan</p>
+                    </div>
+                  </div>
+
+                  <div class="flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center text-lg shrink-0">
+                      <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <div>
+                      <h4 class="font-bold text-brand-darkText">WhatsApp Quick Desk</h4>
+                      <p class="text-slate-600">+92 3558602522</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Map Embed -->
+              <div class="rounded-2xl overflow-hidden border border-slate-200 h-64 shadow-sm">
+                <iframe 
+                  title="Contact Page Map"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d53123.6358156637!2d73.7145781!3d33.1481105!2m3!1f0!2f50!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391feb1a2cfbd1d9%3A0xc3b83bc6689d71c4!2sMirpur%2C%20Azad%20Kashmir!5e0!3m2!1sen!2spk!4v1700000000000!5m2!1sen!2spk" 
+                  class="w-full h-full border-0" 
+                  allowfullscreen="" 
+                  loading="lazy">
+                </iframe>
+              </div>
+            </div>
+
+            <!-- Form -->
+            <div class="bg-brand-bgLight p-8 rounded-3xl border border-slate-200 shadow-sm">
+              <h2 class="text-2xl font-bold text-brand-darkText mb-2">Send Message</h2>
+              <p class="text-slate-600 text-sm mb-6">Complete the form for inquiries regarding Cricket, Badminton, or Ludo.</p>
+
+              <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-4">
+                <div>
+                  <label for="contact-name" class="block text-xs font-bold uppercase text-slate-700 mb-1">Full Name</label>
+                  <input type="text" id="contact-name" required placeholder="e.g. allama iqbal" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm">
+                  <span id="err-name" class="text-xs text-red-500 hidden mt-1">Please enter your name.</span>
+                </div>
+
+                <div>
+                  <label for="contact-email" class="block text-xs font-bold uppercase text-slate-700 mb-1">Email Address</label>
+                  <input type="email" id="contact-email" required placeholder="e.g. allamaiqbal@example.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm">
+                  <span id="err-email" class="text-xs text-red-500 hidden mt-1">Please enter a valid email.</span>
+                </div>
+
+                <div>
+                  <label for="contact-sport" class="block text-xs font-bold uppercase text-slate-700 mb-1">Interest</label>
+                  <select id="contact-sport" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white">
+                    <option value="Cricket">Cricket Nets</option>
+                    <option value="Badminton">Badminton Court</option>
+                    <option value="Ludo">Ludo Arena</option>
+                    <option value="General">General Inquiry</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="contact-message" class="block text-xs font-bold uppercase text-slate-700 mb-1">Message</label>
+                  <textarea id="contact-message" rows="4" required placeholder="Write message..." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm"></textarea>
+                  <span id="err-message" class="text-xs text-red-500 hidden mt-1">Message required.</span>
+                </div>
+
+                <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-royal hover:bg-blue-600 text-white font-bold text-sm shadow-md transition">
+                  Submit Form
+                </button>
+              </form>
+
+              <div id="form-success" class="hidden mt-4 p-4 rounded-xl bg-emerald-100 border border-emerald-300 text-emerald-800 text-sm">
+                <i class="fa-solid fa-circle-check mr-2"></i> Inquiry submitted successfully!
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PAGE 7: CODE INSPECTOR & ARCHITECTURE EXPLORER -->
+   
+  <!-- ==================== BACK TO TOP BUTTON ==================== -->
+  <button id="back-to-top" onclick="scrollToTop()" class="fixed bottom-6 right-6 z-40 bg-brand-royal hover:bg-blue-600 text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center transition-all opacity-0 pointer-events-none transform translate-y-4">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- ==================== FOOTER WITH DEVELOPER ATTRIBUTION ==================== -->
+  <footer class="bg-brand-navy text-white border-t border-slate-800 pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
+        
+        <!-- Col 1: Brand Info -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 flex items-center justify-center rounded-xl bg-gradient-to-br from-brand-royal to-brand-sky p-0.5">
+              <svg class="w-full h-full rounded-[10px] bg-brand-navy p-1" viewBox="0 0 100 100" fill="none">
+                <circle cx="50" cy="50" r="30" stroke="#38BDF8" stroke-width="8"/>
+              </svg>
+            </div>
+            <span class="text-lg font-black tracking-wider text-white">JCC SPORTS ARENA</span>
+          </div>
+          <p class="text-slate-400 text-xs leading-relaxed">
+            Mirpur, Azad Kashmir's premier home for Cricket, Badminton, and Ludo gaming tournaments.
+          </p>
+        </div>
+
+        <!-- Col 2: Navigation Links -->
+        <div>
+          <h4 class="text-sm font-bold uppercase tracking-wider text-brand-sky mb-4">Quick Navigation</h4>
+          <ul class="space-y-2 text-xs text-slate-300">
+            <li><button onclick="switchPage('home')" class="hover:text-brand-sky transition">Home</button></li>
+            <li><button onclick="switchPage('about')" class="hover:text-brand-sky transition">About JCC</button></li>
+            <li><button onclick="switchPage('sports')" class="hover:text-brand-sky transition">Sports & Facilities</button></li>
+            <li><button onclick="switchPage('players')" class="hover:text-brand-sky transition">Players Community</button></li>
+            <li><button onclick="switchPage('gallery')" class="hover:text-brand-sky transition">Media Gallery</button></li>
+            <li><button onclick="switchPage('contact')" class="hover:text-brand-sky transition">Contact Information</button></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Sports -->
+        <div>
+          <h4 class="text-sm font-bold uppercase tracking-wider text-brand-sky mb-4">Featured Sports</h4>
+          <ul class="space-y-2 text-xs text-slate-300">
+            <li><button onclick="switchPage('sports')" class="hover:text-brand-sky transition">Cricket Practice Nets</button></li>
+            <li><button onclick="switchPage('sports')" class="hover:text-brand-sky transition">Indoor Badminton Courts</button></li>
+            <li><button onclick="switchPage('sports')" class="hover:text-brand-sky transition">Ludo Mind Games Arena</button></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Developer Credit Box -->
+        <div class="bg-slate-800/80 p-4 rounded-2xl border border-slate-700/80 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-brand-gold">Developer Attribution</h4>
+          <p class="text-xs text-slate-300 leading-snug">Designed & Built by <strong class="text-white">Abdul Samad</strong></p>
+          <div class="flex items-center gap-3 text-brand-sky text-sm">
+            <a href="https://github.com/Abdul-Samad-1020" target="_blank" class="hover:text-white transition" title="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/abdulsamadmughal" target="_blank" class="hover:text-white transition" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="mailto:abdulsamadmughal@icloud.com" class="hover:text-white transition" title="Email"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom Bar -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+        <p>© 2026 JCC Sports Arena (Mirpur, Azad Kashmir). All rights reserved.</p>
+        <p class="text-slate-400">Created by <a href="https://github.com/Abdul-Samad-1020" target="_blank" class="text-brand-sky font-semibold hover:underline">Abdul Samad</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
